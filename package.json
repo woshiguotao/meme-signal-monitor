@@ -1,0 +1,21 @@
+{
+  "name": "meme-signal-monitor",
+  "version": "1.0.0",
+  "description": "MEME 币监控信号系统 - 整合 Binance Web3 多技能",
+  "main": "meme-signal-monitor.js",
+  "scripts": {
+    "scan": "node meme-signal-monitor.js scan",
+    "watch": "node meme-signal-monitor.js watch",
+    "start": "node meme-signal-monitor.js start"
+  },
+  "keywords": [
+    "meme",
+    "crypto",
+    "binance",
+    "web3",
+    "signal",
+    "monitor"
+  ],
+  "author": "openclaw-workspace",
+  "license": "MIT"
+}
