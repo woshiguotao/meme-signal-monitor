@@ -1,6 +1,6 @@
 # MEME Signal Monitor - BSC 专用版
 
-🚀 整合 Binance Web3 多技能的 MEME 币发现和监控系统
+🚀 整合 Binance Web3 多技能的 MEME 币发现和监控系统 目前只用于OpenClaw
 
 **注意：本版本仅支持 BSC 链 (Binance Smart Chain)**
 
